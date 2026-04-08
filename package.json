@@ -1,0 +1,27 @@
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test:e2e": "cypress run",
+    "test:e2e:ci": "start-server-and-test \"npm run start\" http://127.0.0.1:3000 \"npm run cy:run\""
+  },
+  "dependencies": {
+    "next": "15.5.10",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "cypress": "^15.13.0",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.10",
+    "start-server-and-test": "^3.0.0"
+  }
+}
